@@ -127,22 +127,14 @@ this.render();
    * for "combine every item in an array into one single number."
    */
   getTotal() {
-    // TODO: replace this line
-    return 0;
+    return this.items.reduce((sum, i) => sum + i.price * i.quantity, 0);
   },
 
   /**
    * TODO 5: Calculate the total NUMBER of items in the cart.
-   *
-   * This is different from `this.items.length` — three different products
-   * with quantity 2 each should count as 6, not 3.
-   *
-   * HINT: same `reduce` shape as getTotal, just adding up quantities
-   * instead of price times quantity.
    */
   getItemCount() {
-    // TODO: replace this line
-    return 0;
+    return this.items.reduce((sum, i) => sum + i.quantity, 0);
   },
 
   // Provided for you — this turns your `items` array into the actual HTML
